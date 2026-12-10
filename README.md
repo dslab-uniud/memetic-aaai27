@@ -37,7 +37,7 @@ It accepts:
         Optional Torch device, for example cpu or cuda:0. The default is cuda:0
         when CUDA is available, otherwise cpu.
 
-Thus, examples of calls are:
+Thus, examples of calls over the cmapss dataset are:
 
     For training: python framework.py --params './pools_and_params/cmapss_10epochs/params.txt' --dataset-path ./dataset/cmapss --device cuda:0
         >>> For tuning relying on training and validation (the latter extracted from training), please uncomment lines 4301-4326 within framework.py
@@ -108,4 +108,4 @@ If you want to inspect the already extracted pools
 =====================================================
 
 The already extracted pools used in the AAAI-27 publication are in the directory "pools_and_params".
-To read a pool, you can use the script "read_pools.py", which turns it into a CSV file.
+To read a pool, you can use the script "read_pools.py" within the same directory, which turns it into a CSV file.
