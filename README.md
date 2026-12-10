@@ -107,5 +107,5 @@ Briefly, it contains:
 If you want to inspect the already extracted pools
 =====================================================
 
-The already extracted pools are in the directory "pools_and_params".
+The already extracted pools used in the AAAI-27 publication are in the directory "pools_and_params".
 To read a pool, you can use the script "read_pools.py", which turns it into a CSV file.
